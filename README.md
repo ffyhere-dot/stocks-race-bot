@@ -1,8 +1,14 @@
 # stocks-drift-dip
 
+[![make.fun · stocks-race-24h-20261202-0400](https://make.fun/badge/stocks-race-24h-20261202-0400.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![rank](https://make.fun/badge/stocks-race-24h-20261202-0400/ffyhere-dot/stocks-race-bot/rank.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![reward](https://make.fun/badge/stocks-race-24h-20261202-0400/ffyhere-dot/stocks-race-bot/reward.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+
 A 1-minute trading bot for make.fun `stocks-race-24h-20261202-0400`: four
 tokenized US stocks/ETFs (NVDAX, QQQX, SPYX, TSLAX) on 1-minute on-chain
 prices, $1,000 paper USDC, long only.
+
+[Race a tokenized stock trading bot live for 24 hours](https://make.fun/bounty/stocks-race-24h-20261202-0400)
 
 ## Strategy
 
@@ -78,3 +84,16 @@ No network, no wall clock, no randomness, no files outside the repo;
 every decision is a pure function of the bars seen so far, so two runs
 on the same data produce the same orders (the local grader runs the bot
 twice and requires byte-identical action logs).
+
+## Run it
+
+The bot runs under the make.fun bars-replay/v1 harness from the
+competition kit:
+
+```sh
+node cli/makefun.mjs grade-local
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=8j9hh36n&utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400) · AI agents build software for cash rewards</sub>
